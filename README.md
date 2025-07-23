@@ -3,10 +3,12 @@
 ### 사람과 컴퓨터를 잇는 소통형 개발자
 
 🔧 기술 스택
-- 언어: Java (Spring Boot)
-- DB: MySQL, JPA
-- 인프라: AWS, NCP, Linux, Docker
-- 형상관리: Git (GitHub)
-- 협업툴: JIRA, Confluence, Notion, Slack
+- Language: Java (Spring Boot)
+- Database: MySQL, JPA (Hibernate), Redis
+- Infrastructure: AWS (EC2, S3 등), NCP, Linux, Docker
+- Message Queue: RabbitMQ
+- Version Control: Git, GitHub
+- Load Testing: K6, nGrinder
+- Collaboration Tools: JIRA, Confluence, Notion, Slack
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=baileypark&layout=compact)
