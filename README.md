@@ -9,6 +9,5 @@
 - Message Queue: RabbitMQ
 - Version Control: Git, GitHub
 - Load Testing: K6, nGrinder
+- Monitoring : Pinpoint, Opensearch
 - Collaboration Tools: JIRA, Confluence, Notion, Slack
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=baileypark&layout=compact)
